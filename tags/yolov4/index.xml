@@ -1,8 +1,71 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>yolov4 on Pan'Log</title><link>https://payne4handsome.github.io/tags/yolov4/</link><description>Recent content in yolov4 on Pan'Log</description><image><title>Pan'Log</title><url>https://payne4handsome.github.io/papermod-cover.png</url><link>https://payne4handsome.github.io/papermod-cover.png</link></image><generator>Hugo -- gohugo.io</generator><lastBuildDate>Tue, 27 Sep 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://payne4handsome.github.io/tags/yolov4/index.xml" rel="self" type="application/rss+xml"/><item><title>YOLOv4学习摘要</title><link>https://payne4handsome.github.io/posts/machine-learning/yolov4%E5%AD%A6%E4%B9%A0%E6%91%98%E8%A6%81/</link><pubDate>Tue, 27 Sep 2022 00:00:00 +0000</pubDate><guid>https://payne4handsome.github.io/posts/machine-learning/yolov4%E5%AD%A6%E4%B9%A0%E6%91%98%E8%A6%81/</guid><description>本文主要是学习yolov4论文的一些学习笔记，可能不会那么详细。所以在文章最后列出了一些参考文献，供大家参考 yolo系列发展历程
-yolo系列 发表时间 作者 mAP FPS mark yolov1 2016 Joseph Redmon 63.4
-(VOC 2007+2012) 45 (448*448) yolov2 2016 Joseph Redmon 21.6
-(coco test-dev2015) 59(480*480) yolov3 2018 Joseph Redmon 33
-(coco) 20(608608), 35(416416) yolov4 2020 Alexey Bochkovskiy、Chien-Yao Wang 43.5
-(coco) 65(608*608) yolov5 2020 Glenn Jocher （Ultralytics CEO） 48.2 (coco) 没有实测数据 没有论文，学术界不认可；该模型有不同大小的模型 scaled-yolov4 2021 Chien-Yao Wang、 Alexey Bochkovskiy 47.8
-(coco) 62（608*608） 该模型有不同大小的模型 插曲，与中心思想无关 我们看到yolov1到v4 是由不同作者完成的，因为yolo 原作者已经在2018年推出CV界了，在yolov3论文的最后作者是这么写的 他发现他的研究成果被应用于战争，还有一些隐私的问题，所以他决定推出了&amp;hellip;&amp;hellip; yolo系统v1-v3由原作者Joseph Redmon完成，v4由AB(Alexey Bochkovskiy)完成，AB是参与前几个系列yolo代码的开发的，并且yolov4是得到原作者的认可的，在作者的原网页上有引用。
-代码实现</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Yolov4 on Pan'Log</title><link>https://payne4handsome.github.io/tags/yolov4/</link><description>Recent content in Yolov4 on Pan'Log</description><image><title>Pan'Log</title><url>https://payne4handsome.github.io/papermod-cover.png</url><link>https://payne4handsome.github.io/papermod-cover.png</link></image><generator>Hugo -- gohugo.io</generator><language>zh</language><managingEditor>Pan</managingEditor><webMaster>Pan</webMaster><lastBuildDate>Tue, 27 Sep 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://payne4handsome.github.io/tags/yolov4/index.xml" rel="self" type="application/rss+xml"/><item><title>YOLOv4学习摘要</title><link>https://payne4handsome.github.io/posts/machine-learning/yolov4%E5%AD%A6%E4%B9%A0%E6%91%98%E8%A6%81/</link><pubDate>Tue, 27 Sep 2022 00:00:00 +0000</pubDate><author>Pan</author><guid>https://payne4handsome.github.io/posts/machine-learning/yolov4%E5%AD%A6%E4%B9%A0%E6%91%98%E8%A6%81/</guid><description>&lt;p&gt;本文主要是学习yolov4论文的一些学习笔记，可能不会那么详细。所以在文章最后列出了一些参考文献，供大家参考
+&lt;img loading="lazy" src="https://payne4handsome.github.io/YOLOv4%e5%ad%a6%e4%b9%a0%e6%91%98%e8%a6%81/8596800-9faebc33a9e7e4ac.png" alt="image.png" /&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;yolo系列发展历程&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;yolo系列&lt;/th&gt;
+&lt;th style="text-align: center"&gt;发表时间&lt;/th&gt;
+&lt;th style="text-align: center"&gt;作者&lt;/th&gt;
+&lt;th style="text-align: center"&gt;mAP&lt;/th&gt;
+&lt;th style="text-align: center"&gt;FPS&lt;/th&gt;
+&lt;th style="text-align: center"&gt;mark&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;yolov1&lt;/td&gt;
+&lt;td style="text-align: center"&gt;2016&lt;/td&gt;
+&lt;td style="text-align: center"&gt;Joseph Redmon&lt;/td&gt;
+&lt;td style="text-align: center"&gt;63.4&lt;br&gt;(VOC 2007+2012)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;45 (448*448)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;yolov2&lt;/td&gt;
+&lt;td style="text-align: center"&gt;2016&lt;/td&gt;
+&lt;td style="text-align: center"&gt;Joseph Redmon&lt;/td&gt;
+&lt;td style="text-align: center"&gt;21.6&lt;br&gt;(coco test-dev2015)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;59(480*480)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;yolov3&lt;/td&gt;
+&lt;td style="text-align: center"&gt;2018&lt;/td&gt;
+&lt;td style="text-align: center"&gt;Joseph Redmon&lt;/td&gt;
+&lt;td style="text-align: center"&gt;33&lt;br&gt;(coco)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;20(608&lt;em&gt;608), 35(416&lt;/em&gt;416)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;yolov4&lt;/td&gt;
+&lt;td style="text-align: center"&gt;2020&lt;/td&gt;
+&lt;td style="text-align: center"&gt;Alexey Bochkovskiy、Chien-Yao Wang&lt;/td&gt;
+&lt;td style="text-align: center"&gt;43.5&lt;br&gt;(coco)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;65(608*608)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;yolov5&lt;/td&gt;
+&lt;td style="text-align: center"&gt;2020&lt;/td&gt;
+&lt;td style="text-align: center"&gt;Glenn Jocher （Ultralytics CEO）&lt;/td&gt;
+&lt;td style="text-align: center"&gt;48.2 &lt;br&gt;(coco)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;没有实测数据&lt;/td&gt;
+&lt;td style="text-align: center"&gt;没有论文，学术界不认可；该模型有不同大小的模型&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;scaled-yolov4&lt;/td&gt;
+&lt;td style="text-align: center"&gt;2021&lt;/td&gt;
+&lt;td style="text-align: center"&gt;Chien-Yao Wang、 Alexey Bochkovskiy&lt;/td&gt;
+&lt;td style="text-align: center"&gt;47.8&lt;br&gt;(coco)&lt;/td&gt;
+&lt;td style="text-align: center"&gt;62（608*608）&lt;/td&gt;
+&lt;td style="text-align: center"&gt;该模型有不同大小的模型&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;插曲，与中心思想无关&lt;/strong&gt;
+我们看到yolov1到v4 是由不同作者完成的，因为yolo 原作者已经在2018年推出CV界了，在yolov3论文的最后作者是这么写的
+&lt;img loading="lazy" src="https://payne4handsome.github.io/YOLOv4%e5%ad%a6%e4%b9%a0%e6%91%98%e8%a6%81/8596800-0f583a3c6c3ab0bd.png" alt="yolov3作者原话" /&gt;
+他发现他的研究成果被应用于战争，还有一些隐私的问题，所以他决定推出了&amp;hellip;&amp;hellip;
+yolo系统v1-v3由原作者Joseph Redmon完成，v4由AB(Alexey Bochkovskiy)完成，AB是参与前几个系列yolo代码的开发的，并且yolov4是得到原作者的认可的，在作者的原网页上有引用。&lt;/p&gt;</description></item></channel></rss>

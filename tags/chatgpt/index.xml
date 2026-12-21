@@ -1,3 +1,29 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>chatgpt on Pan'Log</title><link>https://payne4handsome.github.io/tags/chatgpt/</link><description>Recent content in chatgpt on Pan'Log</description><image><title>Pan'Log</title><url>https://payne4handsome.github.io/papermod-cover.png</url><link>https://payne4handsome.github.io/papermod-cover.png</link></image><generator>Hugo -- gohugo.io</generator><lastBuildDate>Mon, 31 Jul 2023 14:02:00 +0800</lastBuildDate><atom:link href="https://payne4handsome.github.io/tags/chatgpt/index.xml" rel="self" type="application/rss+xml"/><item><title>Openai GPT Prompt 官方教程</title><link>https://payne4handsome.github.io/posts/machine-learning/openai-gpt-prompt-%E5%AE%98%E6%96%B9%E6%95%99%E7%A8%8B/</link><pubDate>Mon, 31 Jul 2023 14:02:00 +0800</pubDate><guid>https://payne4handsome.github.io/posts/machine-learning/openai-gpt-prompt-%E5%AE%98%E6%96%B9%E6%95%99%E7%A8%8B/</guid><description>openai官方教程(六大策略) Six strategies for getting better results
-一、Write clear instructions Include details in your query to get more relevant answers 在你的问题中包含细节，以获得更相关的答案
-bad good Who’s president? Who was the president of Mexico in 2021, and how frequently are elections held? Write code to calculate the Fibonacci sequence. Write a TypeScript function to efficiently calculate the Fibonacci sequence. Comment the code liberally to explain what each piece does and why it&amp;rsquo;s written that way.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Chatgpt on Pan'Log</title><link>https://payne4handsome.github.io/tags/chatgpt/</link><description>Recent content in Chatgpt on Pan'Log</description><image><title>Pan'Log</title><url>https://payne4handsome.github.io/papermod-cover.png</url><link>https://payne4handsome.github.io/papermod-cover.png</link></image><generator>Hugo -- gohugo.io</generator><language>zh</language><managingEditor>Pan</managingEditor><webMaster>Pan</webMaster><lastBuildDate>Mon, 31 Jul 2023 14:02:00 +0800</lastBuildDate><atom:link href="https://payne4handsome.github.io/tags/chatgpt/index.xml" rel="self" type="application/rss+xml"/><item><title>Openai GPT Prompt 官方教程</title><link>https://payne4handsome.github.io/posts/machine-learning/openai-gpt-prompt-%E5%AE%98%E6%96%B9%E6%95%99%E7%A8%8B/</link><pubDate>Mon, 31 Jul 2023 14:02:00 +0800</pubDate><author>Pan</author><guid>https://payne4handsome.github.io/posts/machine-learning/openai-gpt-prompt-%E5%AE%98%E6%96%B9%E6%95%99%E7%A8%8B/</guid><description>&lt;h2 id="openai官方教程六大策略"&gt;openai官方教程(六大策略)&lt;/h2&gt;
+&lt;p&gt;Six strategies for getting better results&lt;/p&gt;
+&lt;h3 id="一write-clear-instructions"&gt;一、Write clear instructions&lt;/h3&gt;
+&lt;h4 id="include-details-in-your-query-to-get-more-relevant-answers"&gt;Include details in your query to get more relevant answers&lt;/h4&gt;
+&lt;p&gt;在你的问题中包含细节，以获得更相关的答案&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;bad&lt;/th&gt;
+&lt;th&gt;good&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Who’s president?&lt;/td&gt;
+&lt;td&gt;Who was the president of Mexico in 2021, and how frequently are elections held?&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Write code to calculate the Fibonacci sequence.&lt;/td&gt;
+&lt;td&gt;Write a TypeScript function to efficiently calculate the Fibonacci sequence. Comment the code liberally to explain what each piece does and why it&amp;rsquo;s written that way.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Summarize the meeting notes.&lt;/td&gt;
+&lt;td&gt;Summarize the meeting notes in a single paragraph. Then write a markdown list of the speakers and each of their key points. Finally, list the next steps or action items suggested by the speakers, if any.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h4 id="ask-the-model-to-adopt-a-persona"&gt;Ask the model to adopt a persona&lt;/h4&gt;
+&lt;p&gt;prompt中指定角色（openai api中通过角色system来设定角色）&lt;/p&gt;</description></item></channel></rss>
